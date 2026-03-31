@@ -1,0 +1,61 @@
+{
+  "kind": "collectionType",
+  "collectionName": "variants",
+  "info": {
+    "singularName": "variant",
+    "pluralName": "variants",
+    "displayName": "Variant",
+    "description": "Sellable pack sizes for each product"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "sku": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "pack_label_en": {
+      "type": "string",
+      "required": true
+    },
+    "pack_label_ta": {
+      "type": "string",
+      "required": true
+    },
+    "quantity": {
+      "type": "decimal"
+    },
+    "unit": {
+      "type": "enumeration",
+      "enum": [
+        "ml",
+        "l",
+        "g",
+        "kg"
+      ]
+    },
+    "mrp": {
+      "type": "decimal"
+    },
+    "selling_price": {
+      "type": "decimal",
+      "required": true
+    },
+    "stock_quantity": {
+      "type": "integer",
+      "default": 0
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "product": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::product.product",
+      "inversedBy": "variants"
+    }
+  }
+}

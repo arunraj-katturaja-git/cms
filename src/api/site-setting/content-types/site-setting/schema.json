@@ -1,0 +1,53 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "Site Setting",
+    "description": "Global site identity and footer details"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "site_name_en": {
+      "type": "string",
+      "required": true
+    },
+    "site_name_ta": {
+      "type": "string"
+    },
+    "tagline_en": {
+      "type": "string"
+    },
+    "tagline_ta": {
+      "type": "string"
+    },
+    "support_phone": {
+      "type": "string"
+    },
+    "mobile": {
+      "type": "string"
+    },
+    "address_en": {
+      "type": "text"
+    },
+    "address_ta": {
+      "type": "text"
+    },
+    "footer_note_en": {
+      "type": "string"
+    },
+    "footer_note_ta": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

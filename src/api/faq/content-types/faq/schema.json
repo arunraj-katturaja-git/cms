@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "faqs",
+  "info": {
+    "singularName": "faq",
+    "pluralName": "faqs",
+    "displayName": "FAQ",
+    "description": "Bilingual FAQ entries for chatbot and help pages"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "question_en": {
+      "type": "string",
+      "required": true
+    },
+    "question_ta": {
+      "type": "string",
+      "required": true
+    },
+    "answer_en": {
+      "type": "richtext",
+      "required": true
+    },
+    "answer_ta": {
+      "type": "richtext",
+      "required": true
+    },
+    "topic": {
+      "type": "enumeration",
+      "enum": [
+        "product",
+        "shipping",
+        "orders",
+        "payment",
+        "general"
+      ],
+      "default": "general"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "sort_order": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

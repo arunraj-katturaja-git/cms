@@ -1,0 +1,108 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home Page",
+    "description": "Homepage static texts and visual settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "hero_eyebrow_en": {
+      "type": "string"
+    },
+    "hero_eyebrow_ta": {
+      "type": "string"
+    },
+    "hero_title_en": {
+      "type": "string"
+    },
+    "hero_title_ta": {
+      "type": "string"
+    },
+    "hero_subtitle_en": {
+      "type": "text"
+    },
+    "hero_subtitle_ta": {
+      "type": "text"
+    },
+    "hero_primary_cta_en": {
+      "type": "string"
+    },
+    "hero_primary_cta_ta": {
+      "type": "string"
+    },
+    "hero_secondary_cta_en": {
+      "type": "string"
+    },
+    "hero_secondary_cta_ta": {
+      "type": "string"
+    },
+    "featured_title_en": {
+      "type": "string"
+    },
+    "featured_title_ta": {
+      "type": "string"
+    },
+    "featured_subtitle_en": {
+      "type": "string"
+    },
+    "featured_subtitle_ta": {
+      "type": "string"
+    },
+    "support_title_en": {
+      "type": "string"
+    },
+    "support_title_ta": {
+      "type": "string"
+    },
+    "support_body_en": {
+      "type": "text"
+    },
+    "support_body_ta": {
+      "type": "text"
+    },
+    "quality_points_en": {
+      "type": "text"
+    },
+    "quality_points_ta": {
+      "type": "text"
+    },
+    "storyboard_title_en": {
+      "type": "string"
+    },
+    "storyboard_title_ta": {
+      "type": "string"
+    },
+    "storyboard_subtitle_en": {
+      "type": "text"
+    },
+    "storyboard_subtitle_ta": {
+      "type": "text"
+    },
+    "hero_banner_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "featured_background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "support_background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

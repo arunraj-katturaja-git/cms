@@ -1,0 +1,53 @@
+{
+  "kind": "collectionType",
+  "collectionName": "banners",
+  "info": {
+    "singularName": "banner",
+    "pluralName": "banners",
+    "displayName": "Banner",
+    "description": "Homepage marketing banners"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title_en": {
+      "type": "string",
+      "required": true
+    },
+    "title_ta": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle_en": {
+      "type": "text"
+    },
+    "subtitle_ta": {
+      "type": "text"
+    },
+    "cta_text_en": {
+      "type": "string"
+    },
+    "cta_text_ta": {
+      "type": "string"
+    },
+    "cta_link": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "sort_order": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}
